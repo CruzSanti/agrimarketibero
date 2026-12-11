@@ -1,0 +1,4 @@
+:root {
+  --border-default: 1px solid var(--border);
+  --radius-pill: 999px;
+}

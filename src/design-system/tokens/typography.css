@@ -1,0 +1,7 @@
+:root {
+  --font-body: Georgia, "Times New Roman", serif;
+  --font-small: 0.82rem;
+  --font-normal: 1rem;
+  --font-title: clamp(1.9rem, 8vw, 2.25rem);
+  --line-height: 1.48;
+}
